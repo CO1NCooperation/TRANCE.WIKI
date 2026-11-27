@@ -1,0 +1,21 @@
+[Unit]
+Description=Trance Wiki R2 catalog reader
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+Environment=CATALOG_STORAGE=r2
+Environment=HOME=/opt/trance-wiki-r2
+EnvironmentFile=/etc/trance-wiki-r2.env
+WorkingDirectory=/opt/trance-wiki-r2
+ExecStart=/opt/trance-wiki-r2/bin/node /opt/trance-wiki-r2/public-catalog.mjs
+Restart=on-failure
+DynamicUser=true
+NoNewPrivileges=true
+ProtectSystem=strict
+ProtectHome=true
+PrivateTmp=true
+
+[Install]
+WantedBy=multi-user.target

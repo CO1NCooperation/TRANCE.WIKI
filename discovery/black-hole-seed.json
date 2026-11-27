@@ -1,0 +1,29 @@
+{
+  "checkedOn": "2026-11-27",
+  "directoryPages": [
+    ["Ace of Clubs", "Afterdark", "AVA Chill", "AVA Deep", "AVA Recordings", "AVA White", "Avanti", "Black Hole", "Coldharbour", "Coldharbour Recordings Black", "Dinamode", "Elpida Music", "Force Of Habit", "Gameroom", "In Trance We Trust", "Kryteria", "Magic Island Records", "Magik Muzik", "Muse Music Euphoria", "Outburst Records", "Pure Trance", "Pure Trance Neon", "Regenerate Records", "Subculture"],
+    ["Zoomer Records", "A Tribute To Life", "Drizzly Eclipse", "Drizzly Eclipse Black", "Electronic Architecture", "HATHOR", "HTE Recordings", "intonenation Axiom", "LNG", "Magic Island Deep", "Magic Island Elevate", "Muse Music", "Muse Music Euphoria", "OHM Deep State", "OHM Music", "Outburst Twilight", "Planet Love", "Pure Breaks", "Pure Progressive", "Scorchin' Progressive", "Techburst Records", "Victims Helpline", "VII", "Wake Your Mind"],
+    ["Neo Tokyo Records", "Ginchiest Records", "Afterhours Sleaze", "Trancecoda Records"]
+  ],
+  "additionalCandidates": [
+    {"name":"GO Music","source":"https://www.blackholerecordings.com/"}
+  ],
+  "aliases": {
+    "Coldharbour Recordings": "Coldharbour",
+    "AVA Recordings (Black Hole)": "AVA Recordings"
+  },
+  "relationships": [
+    {"parent":"Black Hole Recordings","label":"Black Hole","type":"imprint","source":"https://www.blackholerecordings.com/labels/black-hole"},
+    {"parent":"Black Hole Recordings","label":"In Trance We Trust","type":"imprint","source":"https://www.blackholerecordings.com/labels/in-trance-we-trust"}
+  ],
+  "releases": [
+    {"label":"Black Hole Recordings","id":"known-universe","title":"Known Universe","date":"2026-07-03","genre":"Trance (Main Floor)","kind":"album","source":"https://www.beatport.com/track/t/29184161?currency=GBP"},
+    {"label":"In Trance We Trust","id":"regulation","title":"Regulation","date":"2026-09-04","genre":"Trance (Main Floor)","kind":"single","source":"https://www.beatport.com/label/in-trance-we-trust/554/tracks"},
+    {"label":"In Trance We Trust","id":"breathe","title":"Breathe","date":"2026-08-28","genre":"Trance (Main Floor)","kind":"single","source":"https://www.beatport.com/label/in-trance-we-trust/554/tracks"},
+    {"label":"Magik Muzik","id":"fatal-signal","title":"Fatal Signal","date":"2026-06-12","genre":"Trance (Main Floor)","kind":"single","source":"https://www.beatport.com/label/magik-muzik/293/tracks?page=1&per_page=150&preorders=false"},
+    {"label":"Magik Muzik","id":"rattlesnake","title":"Rattlesnake","date":"2026-06-05","genre":"Trance (Main Floor)","kind":"single","source":"https://www.beatport.com/label/magik-muzik/293/tracks?page=1&per_page=150&preorders=false"},
+    {"label":"Subculture","id":"fulcrum","title":"Fulcrum","date":"2026-11-20","genre":"Trance (Main Floor)","kind":"single","source":"https://www.beatport.com/genre/trance/7/releases?page=3&per_page=100&preorders=false"},
+    {"label":"AVA Chill","id":"not-afraid","title":"Not Afraid (Effen's Extended Temporal Chill Mix)","date":"2019-09-27","genre":"Trance (Main Floor)","kind":"single","source":"https://www.beatport.com/label/ava-chill/78016/tracks?page=1&per_page=25"},
+    {"label":"AVA Chill","id":"wave-of-affection","title":"Wave of Affection (Chill Mix)","date":"2026-03-13","genre":"Electronica","kind":"single","source":"https://www.beatport.com/label/ava-chill/78016/tracks?page=1&per_page=25"}
+  ]
+}

@@ -1,0 +1,1 @@
+{"private":true,"scripts":{"start":"node server.mjs"},"optionalDependencies":{"@aws-sdk/client-s3":"^3.900.0"}}
